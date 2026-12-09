@@ -90,7 +90,6 @@ Projecting the final K-Means labels back onto the original (unstandardised) KPIs
 
 * `scripts/customer_segmentation_pca_kmeans.R` – Clean, reproducible R pipeline covering preprocessing, EDA, PCA, Ward's hierarchical clustering, `NbClust` validation, K-Means, and KPI profiling.
 * `images/` – Key visualisations generated from the analysis.
-* `docs/Thesis_Italian.pdf` – Original BSc thesis document (in Italian).
 
 ---
 
